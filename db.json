@@ -1,0 +1,9 @@
+
+{
+  "students": [
+    { "id": 1, "name": "Raghav", "course": "React" },
+    { "id": 2, "name": "Mannu", "course": "Java" },
+    { "id": 3, "name": "Viraj", "course": "Dotnet" },
+    { "id": 4, "name": "Kanha", "course": "Python" }
+  ]
+}
